@@ -24,7 +24,7 @@
 - 💻 Full Stack Developer, building with the **MERN stack**
 - 🌐 Exploring **IoT + Machine Learning** for real-world problem solving
 - 🚀 Recently built **ListForge AI**, a multi-agent AI listing platform, in a 48-hour hackathon
-- 📈 Solved **100+ DSA problems** on LeetCode
+- 📈 Solved **200+ DSA problems** on LeetCode
 - 😄 Fun fact: I treat debugging like solving a mystery 🕵️
 - 📫 Reach me at **goyalanant4991@gmail.com**
 
